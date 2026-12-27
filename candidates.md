@@ -36,3 +36,17 @@ Revision 1 — give the alarm a named, concrete identity ("cracked plastic roost
 Revision 2 (final) — drop the throat-clearing "That's the ... morning" so the huge number hits as the very first word, as it would when spoken at dawn; use a dash for the half-asleep pause before the confession, and a comma before the twist so "finally dead" lands alone at the end:
 
 > 7,312 mornings you've screamed before sunrise, you cracked plastic rooster — my left eye still opens first, just to check if you're finally dead.
+
+## Revision 3 (repair)
+
+Rewritten by hand in a fresh session after the kit check flagged
+thinking_revised. Drafted, run, and revised twice more before settling:
+
+> 7,312 mornings you've shrieked me awake before sunrise, you cracked plastic rooster — my left eye still cracks open first, just to check if you're finally dead.
+
+Why: "shrieked me awake" makes the speaker the victim in the first
+clause instead of a bystander, and "cracks open" echoes "cracked
+plastic rooster" so the damage is shared between the clock and the
+eye checking whether it is finally dead. The 7,312 mornings, the
+rooster, and the left-eye death-check beats are unchanged; the line
+stays one breath, 160 characters, twist last.
