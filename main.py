@@ -1,1 +1,1 @@
-print("7,312 mornings you've screamed before sunrise, you cracked plastic rooster — my left eye still opens first, just to check if you're finally dead.")
+print("7,312 mornings you've shrieked me awake before sunrise, you cracked plastic rooster — my left eye still cracks open first, just to check if you're finally dead.")
